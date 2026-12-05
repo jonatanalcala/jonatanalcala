@@ -1,75 +1,38 @@
-# Hi, I'm Jonatan Alcala 👋  
-
-🎯 **Global Technology Analyst @ Bank of America** — NYC Metro Area  
-
-🎓 B.S. in Data Science — Concentration in Financial Data Analytics | Minor in Finance
-
-💻 Linux | Python | SQL | Networking | Trading Infrastructure
-
-🚀 Aspiring **Trading Operations Engineer / Trading Infrastructure Engineer / Trading Desk Operations Engineer**  
-
+# Jonatan Alcala
+ 
+**Global Technology Analyst @ Bank of America · Trade Surveillance Technology** · NYC Metro
+I build and run production financial-data infrastructure. I'm focused on trading operations: reliable pipelines, clean data, and fast incident response.
+ 
 ---
-
-## 👨‍💻 About Me
-
-I'm a Global Technology Analyst at Bank of America (NYC Metro), working at the intersection of financial technology and trading infrastructure. My background is in Data Science and Financial Analytics, and my long-term focus is on transitioning into **Trading Operations Engineering** — the discipline of keeping execution systems alive, debugging production incidents under pressure, and building the operational tooling that sits between market data feeds and order management systems.
-
-At BofA, I work on technology systems that support enterprise risk & finance technology — giving me direct exposure to the kind of production infrastructure, data pipelines, and trading-adjacent engineering that TradOps roles are built around. Outside of work, I'm systematically building the systems-level skill set that elite prop firms demand: **Linux internals, Bash scripting, TCP/UDP networking, distributed systems design, FIX protocol, and production observability**.
-
-Previously served **6 years in the Air National Guard (ANG)** in **Cyber Defense Operations** — responsible for the deployment, configuration, and maintenance of enterprise IT systems supporting mission-critical operations. Work spanned endpoint management, network troubleshooting, hardware and software diagnostics, and infrastructure support across both
-classified and unclassified environments. Gained hands-on exposure to network infrastructure — diagnosing connectivity issues, working with switches and routers, and supporting systems where downtime was not an option.
-
----
-
-## 🧠 Core Focus Areas
-- Trading Operations Engineering & Production Support
-- Linux Systems Programming & Bash Scripting
-- Networking — TCP/UDP, Multicast, FIX Protocol
-- Distributed Systems Design & Observability
-- Python Automation, Monitoring & ETL Tooling
-- Financial Market Structure — Order Books, Execution, Post-Trade
-
----
-
-## 🛠️ Technical Skills
-**Languages:** Python, SQL, Bash, C++ (reading & debugging)
-**Libraries/Tools:** Pandas, NumPy, Scikit-learn, Plotly, Dash, psutil, psycopg2
-**Systems:** Linux (processes, signals, sockets, epoll), Git, Docker (in progress)
-**Monitoring:** Prometheus, Grafana, structured logging, alerting pipelines
-**Concepts:** ETL pipelines, socket programming, systems design, option pricing, data engineering
-**Domains:** Trading Infrastructure, Production Operations, Quantitative Finance, Analytics Engineering
-
----
-
-## 📌 Featured Projects
-
-### 🔬 Maximization-Vaccination-Coverage-Optimization
-A Python-based location-allocation optimization project aimed at maximizing vaccination coverage in Arkansas.  
-Incorporates budget constraints, capacity planning, and travel distance modeling to support equitable access and resource allocation.
-
-### 📈 option-greeks-dashboard
-An interactive Python dashboard for option pricing and sensitivity analysis using the Black-Scholes model.  
-Features real-time visualization of option Greeks, dynamic user inputs, and extensible architecture for historical market data integration.
-
-### 🧠 mlp-uci-adultincome
-Implementation of a multilayer perceptron model using the UCI Adult Income dataset.  
-Includes preprocessing pipelines, model training, and evaluation focused on classification performance.
-
-*(More projects available in my repositories — expanding into C++ and trading-focused system design.)*
-
----
-
-## 💼 Professional Experience Snapshot
-- Incoming **Global Technology Analyst — Bank of America (NYC Metro Area)**
-- **Global Technology Summer Analyst — Bank of America (2024 & 2025)**
-- **Data Science Intern — Saatchi & Saatchi X (Publicis Groupe)**
-- Background in Data Science, Financial Analytics, and Optimization Projects
-- 6 Years of Service — Air National Guard (ANG)
-
----
-
-## 📫 Connect With Me
-- GitHub: https://github.com/jonatanalcala  
-- LinkedIn: [LinkedIn](https://www.linkedin.com/in/jonatan-alcala/) 
-
----
+ 
+## What I do
+ 
+- **At work:** I build and support production surveillance systems that run on live trade flow. That covers ETL jobs, PL/SQL detection logic, end-user displays and AutoSys job orchestration, plus production support for Trade Technology. I'm also moving legacy ETL into Python.
+- **Before that:** I spent 6 years in the Air National Guard, Cyber Defense Operations. I supported mission-critical networks and systems where downtime wasn't an option.
+- **On my own time:** I build trading-ops tooling on a Linux box: reconciliation, data-quality checks and market-data parsing.
+ 
+## Stack
+ 
+**Daily:** Python · SQL · PL/SQL (Oracle) · Informatica · AutoSys · Linux · Git
+**Learning through projects:** Bash · MySQL · pytest · cron/systemd
+ 
+## Projects
+ 
+<!--
+Planned order (replace the list below as each ships):
+1. Trade Reconciliation & Data Quality Pipeline  (Mar–Jun 2027)
+2. Market Data & Order Book Analyzer              (Jul–Nov 2027)
+3. AI Ops Agent                                   (Nov 2027–Jan 2028)
+Each entry: one line + one measured number.
+-->
+ 
+- **[option-greeks-dashboard](https://github.com/jonatanalcala/option-greeks-dashboard)**: Interactive Black-Scholes pricing and Greeks dashboard (Python, Dash, Plotly).
+- **[Maximization-Vaccination-Coverage-Optimization](https://github.com/jonatanalcala/Maximization-Vaccination-Coverage-Optimization)**: Location-allocation model for vaccine-site placement under budget and capacity constraints.
+- **[mlp-uci-adultincome](https://github.com/jonatanalcala/mlp-uci-adultincome)**: Multilayer perceptron classifier on the UCI Adult Income dataset.
+ 
+## Background
+ 
+B.S. Data Science (Financial Data Analytics), Minor in Finance · BofA Global Technology Summer Analyst (2024, 2025) · Data Science Intern, Saatchi & Saatchi X (Publicis Groupe)
+ 
+[LinkedIn](https://www.linkedin.com/in/jonatan-alcala/) · [GitHub](https://github.com/jonatanalcala)
+ 

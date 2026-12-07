@@ -8,7 +8,7 @@ I build and run production financial-data infrastructure. I'm focused on trading
  
 ## What I do
  
-- **At work:** I build and support production surveillance systems that run on live trade flow. That covers ETL jobs, PL/SQL detection logic, end-user displays and AutoSys job orchestration, plus production support for Trade Technology. I'm also moving legacy ETL into Python.
+- **At work:** I build and support production surveillance systems that run on live trade flow. That covers ETL jobs, PL/SQL detection logic, end-user displays and AutoSys job orchestration, plus production support for Trade Technology.
 - **Before that:** I spent 6 years in the Air National Guard, Cyber Defense Operations. I supported mission-critical networks and systems where downtime wasn't an option.
 - **On my own time:** I build trading-ops tooling on a Linux box: reconciliation, data-quality checks and market-data parsing.
  
@@ -20,10 +20,10 @@ I build and run production financial-data infrastructure. I'm focused on trading
 ## Projects
  
 <!--
-Planned order (replace the list below as each ships):
+Planned order:
 1. Trade Reconciliation & Data Quality Pipeline  (Mar–Jun 2027)
-2. Market Data & Order Book Analyzer              (Jul–Nov 2027)
-3. AI Ops Agent                                   (Nov 2027–Jan 2028)
+2. Market Data & Order Book Analyzer             (Jul–Nov 2027)
+3. AI Ops Agent                                  (Nov 2027–Jan 2028)
 Each entry: one line + one measured number.
 -->
  

@@ -1,6 +1,7 @@
 # Jonatan Alcala
  
 **Global Technology Analyst @ Bank of America · Trade Surveillance Technology** · NYC Metro
+
 I build and run production financial-data infrastructure. I'm focused on trading operations: reliable pipelines, clean data, and fast incident response.
  
 ---
